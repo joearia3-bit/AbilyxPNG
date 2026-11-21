@@ -1,0 +1,1049 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b63">
+<meta name="description" content="Abilyx PNG — Ability. Independence. Opportunity.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Abilyx PNG | Ability. Independence. Opportunity.</title>
+
+<style>
+:root {
+  --navy:#123b63;
+  --blue:#1769aa;
+  --gold:#e2b84b;
+  --sky:#eaf4fb;
+  --ink:#172433;
+  --muted:#536477;
+  --line:#d6e0e9;
+  --paper:#fff;
+  --scale:1;
+}
+* {box-sizing:border-box}
+html {font-size:calc(16px * var(--scale));scroll-behavior:smooth}
+body {
+  margin:0;
+  background:#f3f7fa;
+  color:var(--ink);
+  font-family:Arial,system-ui,sans-serif;
+  line-height:1.55;
+}
+button,input,select,textarea {font:inherit}
+button {cursor:pointer}
+a {color:var(--blue)}
+:focus-visible {outline:3px solid #e2a900;outline-offset:3px}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:15px;
+  border-bottom:4px solid var(--gold);
+}
+.header-inner {
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+}
+.logo {
+  background:var(--gold);
+  color:var(--navy);
+  padding:9px 13px;
+  border-radius:12px;
+  font-weight:bold;
+  font-size:22px;
+}
+.brand {display:flex;align-items:center;gap:12px}
+.brand strong {display:block;font-size:20px}
+.brand small {color:#eaf4fb}
+.demo {
+  background:#fff3cd;
+  color:#5e4300;
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:bold;
+}
+.container {max-width:1100px;margin:22px auto;padding:0 15px 40px}
+.hero {
+  background:linear-gradient(120deg,#123b63,#1769aa);
+  color:white;
+  padding:26px;
+  border-radius:20px;
+}
+.hero h1 {font-size:clamp(27px,5vw,42px);line-height:1.2}
+.hero p {max-width:700px}
+.hero .tag {color:#ffe49a;font-weight:bold}
+.notice {
+  background:#fff8e7;
+  border-left:5px solid var(--gold);
+  padding:13px;
+  margin:16px 0;
+  border-radius:9px;
+}
+.layout {
+  display:grid;
+  grid-template-columns:220px 1fr;
+  gap:18px;
+  margin-top:20px;
+}
+nav {
+  background:white;
+  border:1px solid var(--line);
+  padding:12px;
+  border-radius:15px;
+  height:max-content;
+  position:sticky;
+  top:10px;
+}
+nav button {
+  display:block;
+  width:100%;
+  text-align:left;
+  border:0;
+  background:transparent;
+  padding:12px;
+  margin:2px 0;
+  border-radius:10px;
+  color:var(--ink);
+  font-weight:bold;
+}
+nav button:hover,nav button.active {
+  background:var(--sky);
+  color:var(--navy);
+}
+.page {display:none}
+.page.active {display:block}
+h2 {color:var(--navy)}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.card {
+  background:white;
+  border:1px solid var(--line);
+  padding:17px;
+  border-radius:15px;
+  margin-bottom:12px;
+}
+.card h3 {color:var(--navy);margin-top:0}
+.card p {color:var(--muted)}
+.btn {
+  display:inline-block;
+  border:0;
+  border-radius:10px;
+  padding:11px 15px;
+  background:var(--blue);
+  color:white;
+  font-weight:bold;
+  min-height:44px;
+}
+.btn.secondary {
+  background:#e8f0f7;
+  color:var(--navy);
+}
+.btn.danger {background:#9e2f2f}
+.actions {display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.field {margin:14px 0}
+.field label {display:block;font-weight:bold;margin-bottom:5px}
+.field input,.field select,.field textarea {
+  width:100%;
+  padding:11px;
+  border:1px solid #9eafbf;
+  border-radius:9px;
+  background:white;
+  color:#172433;
+  min-height:44px;
+}
+.field textarea {min-height:100px}
+.form-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0 14px;
+}
+.full {grid-column:1/-1}
+.status {
+  background:#eaf6ef;
+  color:#155b39;
+  padding:12px;
+  margin:12px 0;
+  border-radius:9px;
+}
+.empty {
+  padding:18px;
+  border:1px dashed #9fb1c1;
+  border-radius:10px;
+  color:var(--muted);
+}
+.item {
+  border-top:1px solid var(--line);
+  padding:12px 0;
+}
+.item:first-child {border-top:0}
+.small {font-size:13px;color:var(--muted)}
+.pill {
+  background:#edf3f8;
+  padding:3px 8px;
+  border-radius:20px;
+  font-size:12px;
+}
+.setting {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  padding:12px 0;
+  border-bottom:1px solid var(--line);
+}
+.setting input {width:22px;height:22px}
+footer {
+  text-align:center;
+  color:var(--muted);
+  margin-top:25px;
+  font-size:13px;
+}
+.modal {
+  display:none;
+  position:fixed;
+  inset:0;
+  background:#071a2bcc;
+  place-items:center;
+  padding:15px;
+  z-index:10;
+}
+.modal.open {display:grid}
+.modal-box {
+  width:min(600px,100%);
+  max-height:90vh;
+  overflow:auto;
+  background:white;
+  border-radius:15px;
+  padding:20px;
+}
+body.high-contrast {
+  --navy:#000;
+  --blue:#003d99;
+  --sky:#fff;
+  --ink:#000;
+  --muted:#222;
+  --line:#000;
+}
+body.reduce-motion,body.reduce-motion * {
+  scroll-behavior:auto!important;
+  animation:none!important;
+  transition:none!important;
+}
+.skip {
+  position:absolute;
+  left:-9999px;
+  background:white;
+  padding:10px;
+}
+.skip:focus {left:10px;z-index:20}
+
+@media(max-width:760px) {
+  .layout {grid-template-columns:1fr}
+  nav {position:static;display:grid;grid-template-columns:repeat(2,1fr)}
+  nav button {font-size:13px;padding:10px}
+  .cards,.form-grid {grid-template-columns:1fr}
+  .full {grid-column:auto}
+  .header-inner {align-items:flex-start}
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="logo">AX</div>
+      <div>
+        <strong>Abilyx PNG</strong>
+        <small>Ability. Independence. Opportunity.</small>
+      </div>
+    </div>
+    <span class="demo">DEMO PROTOTYPE</span>
+  </div>
+</header>
+
+<main class="container" id="main">
+
+<section class="hero">
+  <div class="tag">A more inclusive Papua New Guinea</div>
+  <h1>Your ability. Your choices. Your connections.</h1>
+  <p>
+    Abilyx is a proposed digital platform designed to support
+    independence, everyday assistance, accessibility and
+    opportunities for people with disabilities.
+  </p>
+  <div class="actions">
+    <button class="btn" data-go="request">Request assistance</button>
+    <button class="btn secondary" data-go="feedback">Help shape Abilyx</button>
+  </div>
+</section>
+
+<div class="notice">
+  <strong>Important:</strong> This is a demonstration prototype,
+  not a live support service. Information is saved on this device.
+  No organisation, emergency service or contact is automatically notified.
+</div>
+
+<div class="layout">
+
+<nav aria-label="Main navigation">
+  <button data-page="home" class="active">🏠 Home</button>
+  <button data-page="profile">🧩 My Ability Profile</button>
+  <button data-page="request">🙋 Request Assistance</button>
+  <button data-page="contacts">👥 Trusted Contacts</button>
+  <button data-page="services">🧭 Services Directory</button>
+  <button data-page="opportunities">🌱 Opportunities</button>
+  <button data-page="accessibility">⚙️ Accessibility</button>
+  <button data-page="feedback">💬 PWD Feedback</button>
+  <button data-page="privacy">🔒 Privacy & Safety</button>
+  <p class="small">Nothing About Us Without Us.</p>
+</nav>
+
+<div>
+
+<!-- HOME -->
+<section class="page active" id="page-home">
+  <h2>Welcome to Abilyx</h2>
+  <p>Choose what you would like to do today.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🙋 Everyday Assistance</h3>
+      <p>Describe the support you need.</p>
+      <button class="btn" data-go="request">Make a request</button>
+    </div>
+
+    <div class="card">
+      <h3>🧩 My Ability Profile</h3>
+      <p>Choose your accessibility preferences.</p>
+      <button class="btn secondary" data-go="profile">My profile</button>
+    </div>
+
+    <div class="card">
+      <h3>👥 Trusted Contacts</h3>
+      <p>Keep details of people you choose to contact.</p>
+      <button class="btn secondary" data-go="contacts">Contacts</button>
+    </div>
+
+    <div class="card">
+      <h3>🌱 Opportunities</h3>
+      <p>Explore learning, employment and business areas.</p>
+      <button class="btn secondary" data-go="opportunities">Explore</button>
+    </div>
+  </div>
+</section>
+
+<!-- PHASE 1: PROFILE -->
+<section class="page" id="page-profile">
+  <h2>My Ability Profile</h2>
+  <p>
+    Tell Abilyx what support makes the app easier to use.
+    You do not need to provide a medical diagnosis.
+  </p>
+
+  <form id="profile-form">
+    <div class="card">
+      <h3>Accessibility and support preferences</h3>
+
+      <div class="field">
+        <label><input type="checkbox" name="support" value="Mobility assistance"> Mobility assistance</label>
+        <label><input type="checkbox" name="support" value="Wheelchair access"> Wheelchair access</label>
+        <label><input type="checkbox" name="support" value="Visual assistance"> Visual assistance</label>
+        <label><input type="checkbox" name="support" value="Hearing assistance"> Hearing assistance</label>
+        <label><input type="checkbox" name="support" value="Easy-read information"> Easy-read information</label>
+        <label><input type="checkbox" name="support" value="Support person assistance"> Support person assistance</label>
+      </div>
+
+      <h3>Communication preferences</h3>
+      <div class="field">
+        <label><input type="checkbox" name="communication" value="Written communication"> Written communication</label>
+        <label><input type="checkbox" name="communication" value="Sign language"> Sign language</label>
+        <label><input type="checkbox" name="communication" value="Voice communication"> Voice communication</label>
+        <label><input type="checkbox" name="communication" value="Text communication"> Text communication</label>
+        <label><input type="checkbox" name="communication" value="Visual communication"> Visual communication</label>
+      </div>
+
+      <div class="field">
+        <label for="profile-notes">Additional preferences (optional)</label>
+        <textarea id="profile-notes" placeholder="Describe anything else that helps you use the app."></textarea>
+      </div>
+
+      <button class="btn" type="submit">Save my profile</button>
+    </div>
+  </form>
+
+  <div class="card">
+    <h3>Saved preferences</h3>
+    <div id="profile-output" class="empty">No profile preferences saved.</div>
+  </div>
+</section>
+
+<!-- PHASE 2: ASSISTANCE -->
+<section class="page" id="page-request">
+  <h2>Request Everyday Assistance</h2>
+  <p>Complete your request and review it before saving.</p>
+
+  <form id="request-form" class="card">
+    <div class="field">
+      <label for="req-category">What assistance do you need?</label>
+      <select id="req-category" required>
+        <option value="">Select a category</option>
+        <option>Transport assistance</option>
+        <option>Daily activities</option>
+        <option>Communication assistance</option>
+        <option>Access to services</option>
+        <option>Education assistance</option>
+        <option>Employment assistance</option>
+        <option>Other assistance</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="req-urgency">When do you need assistance?</label>
+      <select id="req-urgency" required>
+        <option value="">Select</option>
+        <option>Not urgent</option>
+        <option>Within a few days</option>
+        <option>As soon as possible</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="req-description">Describe what you need</label>
+      <textarea id="req-description" required placeholder="Explain the assistance you are looking for."></textarea>
+    </div>
+
+    <div class="field">
+      <label for="req-contact">Preferred trusted contact</label>
+      <select id="req-contact">
+        <option value="">No contact selected</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="req-method">Preferred communication</label>
+      <select id="req-method">
+        <option>Phone</option>
+        <option>SMS</option>
+        <option>Text message</option>
+        <option>Email</option>
+        <option>In person</option>
+      </select>
+    </div>
+
+    <button class="btn" type="submit">Review request</button>
+  </form>
+
+  <div class="card">
+    <h3>My saved requests</h3>
+    <div id="requests-output" class="empty">No requests saved.</div>
+  </div>
+</section>
+
+<!-- TRUSTED CONTACTS -->
+<section class="page" id="page-contacts">
+  <h2>Trusted Contacts</h2>
+  <p>Save details of people you personally trust.</p>
+
+  <form id="contact-form" class="card">
+    <div class="field">
+      <label for="contact-name">Contact name</label>
+      <input id="contact-name" required>
+    </div>
+
+    <div class="field">
+      <label for="contact-relationship">Relationship</label>
+      <input id="contact-relationship" placeholder="Family, friend, supporter...">
+    </div>
+
+    <div class="field">
+      <label for="contact-phone">Phone number</label>
+      <input id="contact-phone" type="tel">
+    </div>
+
+    <div class="field">
+      <label for="contact-method">Preferred contact method</label>
+      <select id="contact-method">
+        <option>Phone</option>
+        <option>SMS</option>
+        <option>Email</option>
+      </select>
+    </div>
+
+    <button class="btn" type="submit">Save contact</button>
+  </form>
+
+  <div class="card">
+    <h3>My contacts</h3>
+    <div id="contacts-output" class="empty">No contacts saved.</div>
+  </div>
+</section>
+
+<!-- PHASE 3: SERVICES -->
+<section class="page" id="page-services">
+  <h2>Services Directory</h2>
+  <p>Explore categories of services that could be included in Abilyx.</p>
+  <p class="small">These are example categories, not verified providers.</p>
+  <div id="services-output" class="cards"></div>
+</section>
+
+<!-- OPPORTUNITIES -->
+<section class="page" id="page-opportunities">
+  <h2>Opportunities</h2>
+  <p>Explore possible pathways to independence and participation.</p>
+  <p class="small">These are example opportunity areas, not live vacancies.</p>
+  <div id="opportunities-output" class="cards"></div>
+</section>
+
+<!-- ACCESSIBILITY -->
+<section class="page" id="page-accessibility">
+  <h2>Accessibility Settings</h2>
+  <p>Adjust the app to suit your preferences.</p>
+
+  <div class="card">
+    <div class="field">
+      <label for="text-size">Text size</label>
+      <select id="text-size">
+        <option value="1">Normal</option>
+        <option value="1.15">Large</option>
+        <option value="1.3">Extra large</option>
+      </select>
+    </div>
+
+    <div class="setting">
+      <label for="contrast">High contrast</label>
+      <input id="contrast" type="checkbox">
+    </div>
+
+    <div class="setting">
+      <label for="motion">Reduce animations and movement</label>
+      <input id="motion" type="checkbox">
+    </div>
+  </div>
+</section>
+
+<!-- FEEDBACK -->
+<section class="page" id="page-feedback">
+  <h2>PWD Feedback and Participation</h2>
+  <p>
+    People with disabilities must help design, test and approve
+    Abilyx. Your feedback matters.
+  </p>
+
+  <form id="feedback-form" class="card">
+    <div class="field">
+      <label for="fb-role">How are you participating?</label>
+      <select id="fb-role">
+        <option>Person with a disability</option>
+        <option>Family member or supporter</option>
+        <option>Disability organisation</option>
+        <option>Community representative</option>
+        <option>Developer or technical contributor</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="fb-topic">Feedback area</label>
+      <select id="fb-topic">
+        <option>Accessibility</option>
+        <option>Design and navigation</option>
+        <option>Everyday assistance</option>
+        <option>Services directory</option>
+        <option>Employment and opportunities</option>
+        <option>Privacy and safety</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="fb-message">Your feedback</label>
+      <textarea id="fb-message" required placeholder="What should we improve?"></textarea>
+    </div>
+
+    <div class="field">
+      <label for="fb-contact">Contact details (optional)</label>
+      <input id="fb-contact">
+    </div>
+
+    <button class="btn" type="submit">Save feedback</button>
+  </form>
+
+  <div class="card">
+    <h3>Our commitment</h3>
+    <p>
+      Nothing About Us Without Us. PWD representatives should have
+      meaningful decision-making authority in the design, testing
+      and approval of this platform.
+    </p>
+    <p class="small">Feedback entered here is only saved on this device. It is not sent to the project team.</p>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section class="page" id="page-privacy">
+  <h2>Privacy and Safety</h2>
+
+  <div class="card">
+    <h3>Your information</h3>
+    <p>
+      This prototype saves information in your browser on this device.
+      It does not have a connected server or account system.
+    </p>
+    <p>
+      Avoid entering passwords, financial information or sensitive
+      medical information.
+    </p>
+    <p>
+      Do not assume that a saved assistance request has been sent
+      to another person.
+    </p>
+
+    <div class="actions">
+      <button class="btn secondary" id="export-data">Export my data</button>
+      <button class="btn danger" id="clear-data">Clear my data</button>
+    </div>
+
+    <p id="privacy-status" role="status" class="small"></p>
+  </div>
+
+  <div class="card">
+    <h3>Emergency safety</h3>
+    <p>
+      Abilyx is not an emergency response service.
+      If you are in immediate danger, contact the appropriate
+      emergency service or trusted person directly.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Before public release</h3>
+    <p>
+      Abilyx must be reviewed and tested by people with different
+      disabilities, including people with mobility, vision,
+      hearing, communication and intellectual disabilities.
+    </p>
+  </div>
+</section>
+
+</div>
+</div>
+
+<footer>
+  <strong>Abilyx PNG</strong><br>
+  Ability. Independence. Opportunity.<br>
+  Nothing About Us Without Us.<br>
+  Demonstration prototype — not a live support service.
+</footer>
+</main>
+
+<!-- REQUEST REVIEW -->
+<div class="modal" id="review-modal" role="dialog" aria-modal="true" aria-labelledby="review-title">
+  <div class="modal-box">
+    <h2 id="review-title">Review your request</h2>
+    <div id="review-content"></div>
+    <div class="actions">
+      <button class="btn secondary" id="edit-request">Go back</button>
+      <button class="btn" id="confirm-request">Save request</button>
+    </div>
+    <p class="small">Saving does not send or notify anyone.</p>
+  </div>
+</div>
+
+<script>
+"use strict";
+
+const STORAGE_KEY = "yelo.v1";
+
+function emptyData() {
+  return {
+    profile:{support:[],communication:[],notes:""},
+    contacts:[],
+    requests:[],
+    feedback:[],
+    settings:{textSize:"1",contrast:false,motion:false}
+  };
+}
+
+function loadData() {
+  try {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (!stored) return emptyData();
+    const parsed = JSON.parse(stored);
+    return {...emptyData(),...parsed};
+  } catch {
+    return emptyData();
+  }
+}
+
+let data = loadData();
+let pendingRequest = null;
+
+function saveData() {
+  try {
+    localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
+    return true;
+  } catch {
+    alert("Unable to save data on this device. Check available storage.");
+    return false;
+  }
+}
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g,char=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#039;"
+  })[char]);
+}
+
+/* NAVIGATION */
+function showPage(name) {
+  document.querySelectorAll(".page").forEach(page=>{
+    page.classList.toggle("active",page.id==="page-"+name);
+  });
+  document.querySelectorAll("nav button").forEach(button=>{
+    const active=button.dataset.page===name;
+    button.classList.toggle("active",active);
+    if(active) button.setAttribute("aria-current","page");
+    else button.removeAttribute("aria-current");
+  });
+  document.getElementById("page-"+name)?.scrollIntoView({block:"start",behavior:"smooth"});
+}
+
+document.querySelectorAll("[data-page]").forEach(button=>{
+  button.addEventListener("click",()=>showPage(button.dataset.page));
+});
+
+document.querySelectorAll("[data-go]").forEach(button=>{
+  button.addEventListener("click",()=>showPage(button.dataset.go));
+});
+
+/* PROFILE */
+function renderProfile() {
+  const profile=data.profile;
+  const output=document.getElementById("profile-output");
+
+  if(!profile.support.length&&!profile.communication.length&&!profile.notes) {
+    output.textContent="No profile preferences saved.";
+  } else {
+    output.innerHTML=`
+      <p><strong>Access support:</strong> ${profile.support.map(escapeHTML).join(", ")||"Not selected"}</p>
+      <p><strong>Communication:</strong> ${profile.communication.map(escapeHTML).join(", ")||"Not selected"}</p>
+      <p><strong>Additional notes:</strong> ${escapeHTML(profile.notes)}</p>
+      <p class="small">Saved on this device only.</p>`;
+  }
+
+  document.querySelectorAll('[name="support"]').forEach(input=>{
+    input.checked=profile.support.includes(input.value);
+  });
+  document.querySelectorAll('[name="communication"]').forEach(input=>{
+    input.checked=profile.communication.includes(input.value);
+  });
+  document.getElementById("profile-notes").value=profile.notes;
+}
+
+document.getElementById("profile-form").addEventListener("submit",event=>{
+  event.preventDefault();
+
+  data.profile={
+    support:[...document.querySelectorAll('[name="support"]:checked')].map(x=>x.value),
+    communication:[...document.querySelectorAll('[name="communication"]:checked')].map(x=>x.value),
+    notes:document.getElementById("profile-notes").value.trim()
+  };
+
+  if(saveData()) {
+    renderProfile();
+    alert("Your profile preferences have been saved on this device.");
+  }
+});
+
+/* CONTACTS */
+function renderContacts() {
+  const output=document.getElementById("contacts-output");
+
+  if(!data.contacts.length) {
+    output.innerHTML='<div class="empty">No contacts saved.</div>';
+  } else {
+    output.innerHTML=data.contacts.map((contact,index)=>`
+      <div class="item">
+        <strong>${escapeHTML(contact.name)}</strong>
+        <p>${escapeHTML(contact.relationship)} · ${escapeHTML(contact.phone)}</p>
+        <p class="small">${escapeHTML(contact.method)}</p>
+        <button class="btn danger" data-delete-contact="${index}">Delete</button>
+      </div>`).join("");
+  }
+
+  output.querySelectorAll("[data-delete-contact]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      const index=Number(button.dataset.deleteContact);
+      if(!confirm("Delete this contact?")) return;
+      data.contacts.splice(index,1);
+      saveData();
+      renderContacts();
+      refreshContactOptions();
+    });
+  });
+}
+
+function refreshContactOptions() {
+  const select=document.getElementById("req-contact");
+  const current=select.value;
+
+  select.innerHTML='<option value="">No contact selected</option>';
+
+  data.contacts.forEach((contact,index)=>{
+    const option=document.createElement("option");
+    option.value=String(index);
+    option.textContent=contact.name;
+    select.appendChild(option);
+  });
+
+  if([...select.options].some(option=>option.value===current)) {
+    select.value=current;
+  }
+}
+
+document.getElementById("contact-form").addEventListener("submit",event=>{
+  event.preventDefault();
+
+  const contact={
+    name:document.getElementById("contact-name").value.trim(),
+    relationship:document.getElementById("contact-relationship").value.trim(),
+    phone:document.getElementById("contact-phone").value.trim(),
+    method:document.getElementById("contact-method").value
+  };
+
+  if(!contact.name) return;
+
+  data.contacts.push(contact);
+
+  if(saveData()) {
+    event.target.reset();
+    renderContacts();
+    refreshContactOptions();
+    alert("Contact saved on this device.");
+  }
+});
+
+/* ASSISTANCE REQUESTS */
+function renderRequests() {
+  const output=document.getElementById("requests-output");
+
+  if(!data.requests.length) {
+    output.innerHTML='<div class="empty">No requests saved.</div>';
+    return;
+  }
+
+  output.innerHTML=data.requests.map(request=>`
+    <div class="item">
+      <strong>${escapeHTML(request.category)}</strong>
+      <span class="pill">${escapeHTML(request.urgency)}</span>
+      <p>${escapeHTML(request.description)}</p>
+      <p class="small">${escapeHTML(request.date)}</p>
+      <p class="small">Preferred contact: ${escapeHTML(request.contact||"None")}</p>
+    </div>`).join("");
+}
+
+document.getElementById("request-form").addEventListener("submit",event=>{
+  event.preventDefault();
+
+  const contactIndex=document.getElementById("req-contact").value;
+
+  pendingRequest={
+    category:document.getElementById("req-category").value,
+    urgency:document.getElementById("req-urgency").value,
+    description:document.getElementById("req-description").value.trim(),
+    contact:contactIndex===""?"":data.contacts[Number(contactIndex)]?.name||"",
+    method:document.getElementById("req-method").value,
+    date:new Date().toLocaleString()
+  };
+
+  if(!pendingRequest.category||!pendingRequest.description) {
+    alert("Please complete the required fields.");
+    return;
+  }
+
+  document.getElementById("review-content").innerHTML=`
+    <p><strong>Type:</strong> ${escapeHTML(pendingRequest.category)}</p>
+    <p><strong>When:</strong> ${escapeHTML(pendingRequest.urgency)}</p>
+    <p><strong>What you need:</strong><br>${escapeHTML(pendingRequest.description).replace(/\n/g,"<br>")}</p>
+    <p><strong>Preferred contact:</strong> ${escapeHTML(pendingRequest.contact||"None selected")}</p>
+    <p><strong>Communication:</strong> ${escapeHTML(pendingRequest.method)}</p>`;
+
+  document.getElementById("review-modal").classList.add("open");
+  document.getElementById("confirm-request").focus();
+});
+
+document.getElementById("edit-request").addEventListener("click",()=>{
+  document.getElementById("review-modal").classList.remove("open");
+  document.getElementById("req-description").focus();
+});
+
+document.getElementById("confirm-request").addEventListener("click",()=>{
+  if(!pendingRequest) return;
+
+  data.requests.unshift(pendingRequest);
+
+  if(saveData()) {
+    document.getElementById("request-form").reset();
+    renderRequests();
+    document.getElementById("review-modal").classList.remove("open");
+    pendingRequest=null;
+    alert("Request saved on this device. Nobody has been notified.");
+  }
+});
+
+/* SERVICES DIRECTORY */
+const services=[
+  ["Access and inclusion support","Information about disability rights, advocacy and community inclusion."],
+  ["Rehabilitation and wellbeing","Explore rehabilitation, therapy and wellbeing support options."],
+  ["Assistive technology","Learn about mobility, hearing, vision and communication aids."],
+  ["Education and skills","Explore inclusive learning and skills development pathways."],
+  ["Family and peer support","Explore peer networks and family support initiatives."],
+  ["Transport and accessibility","Explore accessible transport and built-environment information."]
+];
+
+document.getElementById("services-output").innerHTML=services.map(item=>`
+  <article class="card">
+    <h3>${escapeHTML(item[0])}</h3>
+    <p>${escapeHTML(item[1])}</p>
+    <span class="pill">Example category — not verified</span>
+  </article>`).join("");
+
+/* OPPORTUNITIES */
+const opportunities=[
+  ["Inclusive employment","Job readiness, accessible recruitment and workplace inclusion."],
+  ["Training and digital skills","Digital literacy, vocational training and learning opportunities."],
+  ["Entrepreneurship","Small business skills, mentoring and self-employment pathways."],
+  ["Scholarships and education","Inclusive access to education and further study."],
+  ["Leadership and advocacy","Participate in community decisions and advocacy."],
+  ["Peer mentoring","Share experience and learn alongside other people."]
+];
+
+document.getElementById("opportunities-output").innerHTML=opportunities.map(item=>`
+  <article class="card">
+    <h3>${escapeHTML(item[0])}</h3>
+    <p>${escapeHTML(item[1])}</p>
+    <span class="pill">Example area — not a live vacancy</span>
+  </article>`).join("");
+
+/* FEEDBACK */
+document.getElementById("feedback-form").addEventListener("submit",event=>{
+  event.preventDefault();
+
+  const entry={
+    role:document.getElementById("fb-role").value,
+    topic:document.getElementById("fb-topic").value,
+    message:document.getElementById("fb-message").value.trim(),
+    contact:document.getElementById("fb-contact").value.trim(),
+    date:new Date().toLocaleString()
+  };
+
+  if(!entry.message) return;
+
+  data.feedback.unshift(entry);
+
+  if(saveData()) {
+    event.target.reset();
+    alert("Feedback saved on this device. It has not been sent to the project team.");
+  }
+});
+
+/* ACCESSIBILITY SETTINGS */
+function applySettings() {
+  document.documentElement.style.setProperty("--scale",data.settings.textSize);
+  document.body.classList.toggle("high-contrast",data.settings.contrast);
+  document.body.classList.toggle("reduce-motion",data.settings.motion);
+
+  document.getElementById("text-size").value=data.settings.textSize;
+  document.getElementById("contrast").checked=data.settings.contrast;
+  document.getElementById("motion").checked=data.settings.motion;
+}
+
+document.getElementById("text-size").addEventListener("change",event=>{
+  data.settings.textSize=event.target.value;
+  saveData();
+  applySettings();
+});
+
+document.getElementById("contrast").addEventListener("change",event=>{
+  data.settings.contrast=event.target.checked;
+  saveData();
+  applySettings();
+});
+
+document.getElementById("motion").addEventListener("change",event=>{
+  data.settings.motion=event.target.checked;
+  saveData();
+  applySettings();
+});
+
+/* EXPORT DATA */
+document.getElementById("export-data").addEventListener("click",()=>{
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+  const url=URL.createObjectURL(blob);
+  const link=document.createElement("a");
+
+  link.href=url;
+  link.download="abilyx-png-my-data.json";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+
+  URL.revokeObjectURL(url);
+  document.getElementById("privacy-status").textContent="Export prepared. Keep your downloaded file private.";
+});
+
+/* CLEAR DATA */
+document.getElementById("clear-data").addEventListener("click",()=>{
+  if(!confirm("Permanently clear Abilyx data from this browser on this device?")) return;
+
+  data=emptyData();
+  saveData();
+  renderProfile();
+  renderContacts();
+  renderRequests();
+  refreshContactOptions();
+  applySettings();
+
+  document.getElementById("privacy-status").textContent="Your demo data has been cleared.";
+});
+
+/* INITIALISE APPLICATION */
+renderProfile();
+renderContacts();
+renderRequests();
+refreshContactOptions();
+applySettings();
+
+/* OPTIONAL PWA INSTALLATION */
+let installPromptEvent=null;
+
+window.addEventListener("beforeinstallprompt",event=>{
+  event.preventDefault();
+  installPromptEvent=event;
+});
+
+if("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  window.addEventListener("load",()=>{
+    navigator.serviceWorker.register("./sw.js").catch(error=>{
+      console.error("Service worker registration failed:",error);
+    });
+  });
+}
+</script>
+</body>
+</html>
